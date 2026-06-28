@@ -31,61 +31,91 @@ def create_research_tasks(research_question: str) -> list[Task]:
     TODO: Implement the four tasks below
     """
 
-    # =========================================
+     # =========================================
     # Task 1: Query Expansion
     # =========================================
-    # TODO: Create a task that breaks down the research question
-    # into sub-questions, keywords, and search angles
-    #
-    # expand_task = Task(
-    #     description=f"... {research_question} ...",
-    #     agent=query_expander,
-    #     expected_output="..."
-    # )
+    expand_task = Task(
+        description=(
+            f"Research question: {research_question}\n\n"
+            "Break this broad research question into a practical search strategy for a literature review. "
+            "Identify 4-6 sub-questions, key concepts, synonyms, related terms, and likely paper categories to search. "
+            "The output should help the Source Hunter retrieve relevant evidence from the curated AI agent paper corpus."
+        ),
+        agent=query_expander,
+        expected_output=(
+            "A structured search strategy with:\n"
+            "- Restated research question\n"
+            "- 4-6 focused sub-questions\n"
+            "- Keyword groups and synonyms\n"
+            "- Search angles or themes to investigate\n"
+            "- Notes on what kinds of evidence would be useful"
+        ),
+    )
 
     # =========================================
     # Task 2: Source Hunting
     # =========================================
-    # TODO: Create a task that searches the paper corpus
-    # Hint: Use context=[expand_task] to pass the query strategy
-    #
-    # search_task = Task(
-    #     description="...",
-    #     agent=source_hunter,
-    #     context=[expand_task],
-    #     expected_output="..."
-    # )
+    search_task = Task(
+        description=(
+            "Use the query expansion strategy to search the paper corpus with the search_papers tool. "
+            "Find 8-12 highly relevant passages that help answer the research question. "
+            "Search from multiple angles rather than relying on a single query. "
+            "Preserve paper names, citation details, and why each passage is relevant."
+        ),
+        agent=source_hunter,
+        context=[expand_task],
+        expected_output=(
+            "A source evidence brief with 8-12 retrieved passages. For each passage include:\n"
+            "- Paper/source name\n"
+            "- Relevant quote or detailed paraphrase\n"
+            "- Why it matters for the research question\n"
+            "- Any citation details available"
+        ),
+    )
 
     # =========================================
     # Task 3: Synthesis
     # =========================================
-    # TODO: Create a task that synthesizes findings into themes
-    # Hint: Use context=[expand_task, search_task] for full context
-    #
-    # synthesis_task = Task(
-    #     description="...",
-    #     agent=synthesizer,
-    #     context=[expand_task, search_task],
-    #     expected_output="..."
-    # )
+    synthesis_task = Task(
+        description=(
+            "Analyze the query strategy and retrieved source evidence. "
+            "Identify the major themes, areas of agreement, debates, contradictions, limitations, and research gaps. "
+            "Do not simply summarize each paper one by one. Instead, synthesize patterns across the sources."
+        ),
+        agent=synthesizer,
+        context=[expand_task, search_task],
+        expected_output=(
+            "A synthesis memo organized by theme, including:\n"
+            "- Major themes across the literature\n"
+            "- Points of consensus\n"
+            "- Debates or contradictions\n"
+            "- Research gaps or limitations\n"
+            "- Implications for answering the research question"
+        ),
+    )
 
     # =========================================
     # Task 4: Report Writing
     # =========================================
-    # TODO: Create a task that writes the final literature review
-    # Hint: Use context=[expand_task, search_task, synthesis_task]
-    #
-    # report_task = Task(
-    #     description="...",
-    #     agent=report_writer,
-    #     context=[expand_task, search_task, synthesis_task],
-    #     expected_output="..."
-    # )
-
-    # TODO: Return your tasks in order
-    # return [expand_task, search_task, synthesis_task, report_task]
-
-    # Placeholder - replace with your implementation
-    raise NotImplementedError(
-        "TODO: Implement create_research_tasks() in tasks/task_definitions.py"
+    report_task = Task(
+        description=(
+            f"Write a structured literature review answering this research question: {research_question}\n\n"
+            "Use the query strategy, source evidence, and synthesis memo as context. "
+            "The review must be grounded in the retrieved paper corpus and include citations or source references. "
+            "Write in markdown with clear section headings."
+        ),
+        agent=report_writer,
+        context=[expand_task, search_task, synthesis_task],
+        expected_output=(
+            "A complete markdown literature review with these sections:\n"
+            "1. Executive Summary\n"
+            "2. Introduction\n"
+            "3. Methodology\n"
+            "4. Findings by Theme\n"
+            "5. Discussion\n"
+            "6. Conclusion\n"
+            "7. References"
+        ),
     )
+
+    return [expand_task, search_task, synthesis_task, report_task]

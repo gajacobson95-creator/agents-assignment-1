@@ -35,4 +35,18 @@ from crewai import Agent
 # )
 
 # Placeholder - replace with your implementation
-report_writer = None
+report_writer = report_writer = Agent(
+    role="Academic Literature Review Writer",
+    goal=(
+        "Produce a clear, well-structured, citation-grounded literature review "
+        "that answers the research question using the synthesized evidence from the paper corpus."
+    ),
+    backstory=(
+        "You are an academic writing specialist with experience producing literature reviews in artificial intelligence. "
+        "You write in a clear, organized style and always connect claims back to source evidence. "
+        "You structure reports around themes, debates, gaps, and implications rather than listing papers one by one. "
+        "You prioritize accurate attribution, readable organization, and a polished final markdown report."
+    ),
+    tools=[],
+    verbose=True,
+)
