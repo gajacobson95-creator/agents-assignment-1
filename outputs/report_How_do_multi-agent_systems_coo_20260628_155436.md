@@ -1,4 +1,3 @@
-```markdown
 # Literature Review: Coordination and Communication in Multi-Agent Systems
 
 ## Executive Summary
@@ -13,19 +12,19 @@ The literature was selected based on a comprehensive search of recent academic p
 ## Findings by Theme
 
 ### Communication Protocols
-A cornerstone of effective operation in multi-agent systems is the established communication protocols. Wooldridge (1995) notes that protocols like FIPA Agent Communication Language (ACL) and Knowledge Query and Manipulation Language (KQML) are pivotal for structuring dialogues among agents, thereby facilitating efficient interaction (Wooldridge, N. 1995). These protocols dictate the form and structure of messages, allowing agents to exchange information reliably across varied contexts.
+A cornerstone of effective operation in multi-agent systems is the established communication protocols. Wooldridge (1995) notes that protocols like FIPA Agent Communication Language (ACL) and Knowledge Query and Manipulation Language (KQML) are pivotal for structuring dialogues among agents, thereby facilitating efficient interaction (Wooldridge, M. 1995). These protocols dictate the form and structure of messages, allowing agents to exchange information reliably across varied contexts.
 
 ### Collaborative Negotiation
-Negotiation is a critical element of multi-agent coordination, as agents often need to reach agreements despite competing goals. Wooldridge (1995) stresses that structured interaction and consensus-building techniques are necessary for agents to operate within constraints and negotiate effectively. These negotiation capabilities not only enhance decision-making but also facilitate conflict resolution within collaborative settings (Wooldridge, N. 1995).
+Negotiation is a critical element of multi-agent coordination, as agents often need to reach agreements despite competing goals. Wooldridge (1995) stresses that structured interaction and consensus-building techniques are necessary for agents to operate within constraints and negotiate effectively. These negotiation capabilities not only enhance decision-making but also facilitate conflict resolution within collaborative settings (Wooldridge, M. 1995).
 
 ### Environmental Influence
-The environment, which encompasses the context and ecosystem in which agents operate, plays a significant role in their coordination. Wooldridge (1995) highlights how environmental factors can shape agent interactions and strategies (Wooldridge, N. 1995). Camel et al. (2023) further suggest that environmental context necessitates adaptive strategies tailored to specific scenarios, impacting both communication and decision processes (Camel, M. et al. 2023).
+The environment, which encompasses the context and ecosystem in which agents operate, plays a significant role in their coordination. Wooldridge (1995) highlights how environmental factors can shape agent interactions and strategies (Wooldridge, M. 1995). Li et al. (2023) further suggest that environmental context necessitates adaptive strategies tailored to specific scenarios, impacting both communication and decision processes (Li et al., 2023).
 
 ### Coordination Strategies
-Coordination strategies within MAS are characterized by various algorithms and frameworks. Camel et al. (2023) describe the implementation of coordination strategies such as role assignment and priority-based task routing, which promote cooperative behavior among agents (Camel, M. et al. 2023). These strategies aim to optimize the performance of multi-agent systems, particularly in complex environments where agents must work harmoniously.
+Coordination strategies within MAS are characterized by various algorithms and frameworks. Li et al. (2023) describe the implementation of coordination strategies such as role assignment and priority-based task routing, which promote cooperative behavior among agents (Li et al., 2023). These strategies aim to optimize the performance of multi-agent systems, particularly in complex environments where agents must work harmoniously.
 
 ### Heterogeneity vs. Homogeneity in Agents
-The diversity of agents significantly impacts communication efficiency and coordination outcomes. AutoGen et al. (2023) found that heterogeneous agents, when appropriately aligned, can outperform homogeneous systems by leveraging individual strengths to enhance collective efficiency (AutoGen, Q. et al. 2023). This underscores the necessity for careful design considerations in agent composition.
+The diversity of agents significantly impacts communication efficiency and coordination outcomes. Wu et al. (2023) found that heterogeneous agents, when appropriately aligned, can outperform homogeneous systems by leveraging individual strengths to enhance collective efficiency (Wu et al., 2023). This underscores the necessity for careful design considerations in agent composition.
 
 ### Real-Time Communication Challenges
 Real-time communication remains a substantial challenge within multi-agent systems, particularly during periods of high demand. Wang et al. (2023) identify latency and reliability issues that can hinder effective coordination, highlighting significant barriers that MAS must navigate to maintain communication efficiency (Wang, Xi et al. 2023). This suggests that systems must implement robust protocols to mitigate these challenges in dynamic environments.
@@ -39,8 +38,7 @@ Contemporary literature displays a consensus on the significance of tailored com
 The literature reviewed underscores the complexity of coordination and communication in multi-agent systems. Successful implementation of MAS relies on understanding the interplay between communication protocols, negotiation strategies, environmental factors, and agent diversity. Future research should aim to bridge the identified gaps and explore innovative approaches to enhance the robustness of multi-agent systems in real-time scenarios, ultimately leading to more efficient and effective collaborative frameworks.
 
 ## References
-- Wooldridge, N. (1995). *Intelligent Agents: Theory and Practice*. Pages 1-62.
-- Camel, M. et al. (2023). *CAMEL: Communicative Agents for Mind Exploration of Large Language Model Society*.
-- AutoGen, Q. et al. (2023). *AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation*.
+- Wooldridge, M. (1995). *Intelligent Agents: Theory and Practice*. Pages 1-62.
+- Li, G. et al. (2023). *CAMEL: Communicative Agents for Mind Exploration of Large Language Model Society*.
+- Wu, Q. et al. (2023). *AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation*.
 - Wang, Xi et al. (2023). *A Survey on Large Language Model based Autonomous Agents*.
-```

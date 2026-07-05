@@ -1,7 +1,7 @@
 """
 Task Definitions for Research Crew
 
-TODO: Define the four sequential tasks:
+Define the four sequential tasks:
 1. Query Expansion - Break down the research question
 2. Source Hunting - Search the paper corpus
 3. Synthesis - Analyze and synthesize findings
@@ -28,7 +28,6 @@ def create_research_tasks(research_question: str) -> list[Task]:
     Returns:
         List of 4 tasks in execution order
 
-    TODO: Implement the four tasks below
     """
 
      # =========================================

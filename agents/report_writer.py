@@ -1,7 +1,7 @@
 """
 Report Writer Agent
 
-TODO: Implement this agent that produces a well-structured literature
+Report Writer agent produces a well-structured literature
 review with proper citations.
 
 Hints:
@@ -23,18 +23,7 @@ load_dotenv()
 
 from crewai import Agent
 
-# TODO: Create the report_writer agent
-#
-# report_writer = Agent(
-#     role="...",
-#     goal="...",
-#     backstory="...",
-#     tools=[],
-#     verbose=True,
-#     memory=True,
-# )
 
-# Placeholder - replace with your implementation
 report_writer = report_writer = Agent(
     role="Academic Literature Review Writer",
     goal=(

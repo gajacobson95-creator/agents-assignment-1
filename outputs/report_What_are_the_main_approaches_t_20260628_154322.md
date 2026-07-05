@@ -20,11 +20,11 @@ Architectural design is crucial to developing AI agents that can reason and act 
 
 ### 2. Integration of Reasoning and Action
 
-The synthesis of reasoning and action is a recurring theme in literature, highlighting that AI models must effectively intertwine these aspects to function optimally in complex environments. The ReAct framework illustrates the advantages of integrating sparse yet versatile reasoning mechanics with execution capabilities, resulting in superior performance compared to models that handle tasks in isolation (Yao et al., 2023). Furthermore, methods like chain-of-thought prompting enhance reasoning by allowing models to engage in structured problem-solving, thus improving interpretability and decision-making (Cot et al., 2022).
+The synthesis of reasoning and action is a recurring theme in literature, highlighting that AI models must effectively intertwine these aspects to function optimally in complex environments. The ReAct framework illustrates the advantages of integrating sparse yet versatile reasoning mechanics with execution capabilities, resulting in superior performance compared to models that handle tasks in isolation (Yao et al., 2023). Furthermore, methods like chain-of-thought prompting enhance reasoning by allowing models to engage in structured problem-solving, thus improving interpretability and decision-making (Wei et al., 2022).
 
 ### 3. Role of Machine Learning
 
-The interplay between traditional AI approaches and machine learning techniques contributes significantly to the evolution of reasoning capabilities in AI agents. Machine learning methods, especially in large language models, have shown promise in facilitating reasoning by embedding complex decision-making processes into AI frameworks (Valmeekam et al., 2023). Emerging models leverage these enhancements to achieve more meaningful reasoning capabilities, particularly in environments requiring adaptability and real-time responses (Cot et al., 2022).
+The interplay between traditional AI approaches and machine learning techniques contributes significantly to the evolution of reasoning capabilities in AI agents. Machine learning methods, especially in large language models, have shown promise in facilitating reasoning by embedding complex decision-making processes into AI frameworks (Valmeekam et al., 2023). Emerging models leverage these enhancements to achieve more meaningful reasoning capabilities, particularly in environments requiring adaptability and real-time responses (Wei et al., 2022).
 
 ### 4. Cognitive Architectures and Human-Like Reasoning
 

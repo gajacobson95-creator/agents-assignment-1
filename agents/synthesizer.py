@@ -1,7 +1,7 @@
 """
 Synthesizer Agent
 
-TODO: Implement this agent that analyzes collected sources to identify
+Synthesizer agent analyzes collected sources to identify
 themes, agreements, contradictions, and gaps in the literature.
 
 Hints:
@@ -16,18 +16,7 @@ load_dotenv()
 
 from crewai import Agent
 
-# TODO: Create the synthesizer agent
-#
-# synthesizer = Agent(
-#     role="...",
-#     goal="...",
-#     backstory="...",
-#     tools=[],
-#     verbose=True,
-#     memory=True,
-# )
 
-# Placeholder - replace with your implementation
 synthesizer = synthesizer = Agent(
     role="Literature Synthesizer",
     goal=(

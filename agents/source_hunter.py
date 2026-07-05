@@ -1,7 +1,7 @@
 """
 Source Hunter Agent
 
-TODO: Implement this agent that searches the curated paper corpus
+Source Hunter agent searches the curated paper corpus
 to find relevant passages for each sub-question in the query strategy.
 
 Hints:
@@ -17,18 +17,7 @@ load_dotenv()
 from crewai import Agent
 from tools.paper_rag_tool import search_papers
 
-# TODO: Create the source_hunter agent
-#
-# source_hunter = Agent(
-#     role="...",
-#     goal="...",
-#     backstory="...",
-#     tools=[search_papers],  # This tool is required!
-#     verbose=True,
-#     memory=True,
-# )
 
-# Placeholder - replace with your implementation
 source_hunter = Agent(
     role="Source Hunter",
     goal=(

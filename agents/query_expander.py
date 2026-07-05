@@ -1,7 +1,7 @@
 """
 Query Expander Agent
 
-TODO: Implement this agent that transforms a broad research question
+Query Expander agent transforms a broad research question
 into a comprehensive search strategy with sub-questions, keywords,
 and search angles.
 
@@ -17,19 +17,8 @@ load_dotenv()
 
 from crewai import Agent
 
-# TODO: Create the query_expander agent
-#
-# query_expander = Agent(
-#     role="...",
-#     goal="...",
-#     backstory="...",
-#     tools=[],
-#     verbose=True,
-#     memory=True,
-# )
 
-# Placeholder - replace with your implementation
-query_expander = query_expander = Agent(
+query_expander = Agent(
     role="Research Query Strategist",
     goal=(
         "Transform broad research questions into a clear search strategy with "
